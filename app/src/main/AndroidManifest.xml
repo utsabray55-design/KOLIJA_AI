@@ -1,27 +1,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
-    <uses-permission android:name="android.permission.CAMERA"/>
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
 
-    <uses-feature
-        android:name="android.hardware.camera.flash"
-        android:required="false"/>
-
-    <queries>
-        <package android:name="com.facebook.katana"/>
-        <package android:name="com.facebook.lite"/>
-        <package android:name="com.facebook.orca"/>
-        <package android:name="com.android.chrome"/>
-        <package android:name="com.zhiliaoapp.musically"/>
-        <package android:name="com.google.android.apps.messaging"/>
-    </queries>
-
     <application
         android:allowBackup="false"
-        android:label="KOLIJA AI"
+        android:label="KOLIJA AI PRO"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
@@ -36,6 +22,7 @@
         <service
             android:name=".WakeWordService"
             android:exported="false"
+            android:stopWithTask="false"
             android:foregroundServiceType="microphone"/>
 
     </application>
